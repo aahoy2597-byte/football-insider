@@ -1,0 +1,207 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f3f3f3;
+    color:#222;
+    line-height:1.8;
+}
+
+.topbar{
+    background:#c40000;
+    color:#fff;
+    padding:18px 25px;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+}
+
+.logo span{
+    color:#ffd000;
+}
+
+.menu{
+    margin-top:8px;
+    font-size:14px;
+    opacity:.9;
+}
+
+.container{
+    width:95%;
+    max-width:900px;
+    margin:25px auto;
+    background:#fff;
+    border-radius:12px;
+    padding:30px;
+    box-shadow:0 5px 20px rgba(0,0,0,.12);
+}
+
+.kategori{
+    display:inline-block;
+    background:#d60000;
+    color:#fff;
+    padding:7px 15px;
+    border-radius:25px;
+    font-size:13px;
+    font-weight:bold;
+    margin-bottom:18px;
+}
+
+.judul{
+    font-size:40px;
+    line-height:1.2;
+    font-weight:800;
+    margin-bottom:15px;
+}
+
+.judul::after{
+    content:"";
+    display:block;
+    width:120px;
+    height:5px;
+    background:#c40000;
+    margin-top:15px;
+    border-radius:10px;
+}
+
+.info{
+    color:#666;
+    font-size:14px;
+    margin-bottom:25px;
+}
+
+.foto{
+    width:100%;
+    max-height:500px;
+    object-fit:cover;
+    object-position:center;
+    border-radius:12px;
+    display:block;
+    margin:0 auto;
+}
+
+.caption{
+    font-size:13px;
+    color:#666;
+    margin-top:8px;
+    margin-bottom:28px;
+    font-style:italic;
+}
+
+.isi p{
+    font-size:20px;
+    text-align:justify;
+    margin-bottom:22px;
+}
+
+.isi h2{
+    margin-top:40px;
+    margin-bottom:15px;
+    font-size:28px;
+    color:#b00000;
+    border-left:5px solid #b00000;
+    padding-left:12px;
+}
+
+strong{
+    color:#b00000;
+}
+
+footer{
+    margin-top:45px;
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+    font-size:14px;
+}
+
+@media screen and (max-width:768px){
+
+.container{
+    width:100%;
+    margin:0;
+    border-radius:0;
+    padding:20px;
+}
+
+.logo{
+    font-size:24px;
+}
+
+.menu{
+    font-size:12px;
+}
+
+.judul{
+    font-size:30px;
+}
+
+.info{
+    font-size:13px;
+}
+
+.foto{
+    max-height:320px;
+}
+
+.isi p{
+    font-size:17px;
+}
+
+.isi h2{
+    font-size:24px;
+}
+
+}
+
+.breaking{
+    display:flex;
+    align-items:center;
+    background:#111;
+    color:#fff;
+    overflow:hidden;
+    margin-bottom:20px;
+}
+
+.breaking .label{
+    background:#d60000;
+    padding:12px 18px;
+    font-weight:bold;
+}
+
+.breaking marquee{
+    padding:10px;
+    font-size:14px;
+}
+
+.related{
+    display:grid;
+    gap:18px;
+    margin-top:30px;
+}
+
+.card{
+    background:#fafafa;
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:18px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h4{
+    color:#b40000;
+    margin-bottom:8px;
+}
